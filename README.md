@@ -2,7 +2,7 @@
 
 A monospaced stencil display font built from chamfered brackets and split strokes. Made for titles, headings, labels, and HUD/terminal UI, not body text.
 
-Originally built for Personal Use. Open `docs/index.html` to try it in the browser.
+Originally built for Personal Use. Open `docs/index.html` or go to the [site](https://4quarion.github.io/Alterity-Mono/) to try it out!
 
 ![Alterity Mono v1.0 specimen](specimens/AlterityMono-v1.0.png)
 
