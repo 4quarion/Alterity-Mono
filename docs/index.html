@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Alterity Mono v1.0 — Specimen &amp; Tester</title>
+  <style>
+    @font-face {
+      font-family: "Alterity Mono";
+      src: url("data:font/woff2;base64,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") format("woff2"),
+           url("AlterityMono-Regular.woff2") format("woff2"),
+           url("AlterityMono-Regular.woff") format("woff");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: dark;
+      --bg: #0d1014;
+      --panel: #14191f;
+      --panel-2: #1c222a;
+      --text: #e4e8ec;
+      --muted: #949ea8;
+      --rule: #2b333d;
+      --accent: #d45567;
+      --accent-ink: #14080b;
+      --radius: 4px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        color-scheme: light;
+        --bg: #f5f2ed;
+        --panel: #ece7df;
+        --panel-2: #e2dbd0;
+        --text: #1c1f24;
+        --muted: #5d646d;
+        --rule: #cbc3b6;
+        --accent: #a63242;
+        --accent-ink: #fff;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .alterity { font-family: "Alterity Mono", ui-monospace, monospace; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+
+    .wrap {
+      max-width: 68rem;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3.5rem;
+      display: grid;
+      gap: 1.15rem;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: .85rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: 400;
+      letter-spacing: .08em;
+      line-height: 1.2;
+    }
+    header h1 span {
+      font-family: ui-monospace, monospace;
+      font-size: .75rem;
+      color: var(--muted);
+      letter-spacing: 0;
+      margin-left: .4rem;
+    }
+    .subtitle { margin: .25rem 0 0; font-size: .8rem; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: .45rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: .35rem .7rem;
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      background: var(--panel);
+      color: var(--text);
+      font: inherit;
+      font-size: .78rem;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn:hover { border-color: var(--accent); background: var(--panel-2); }
+    .btn.primary {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 600;
+    }
+
+    .presets { display: flex; flex-wrap: wrap; gap: .4rem; }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+    }
+
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+      gap: .9rem 1.1rem;
+      padding: .95rem 1.1rem;
+      font-size: .78rem;
+    }
+    .control label {
+      display: flex;
+      justify-content: space-between;
+      color: var(--muted);
+      margin-bottom: .35rem;
+    }
+    .control strong { color: var(--text); font-weight: 600; font-family: ui-monospace, monospace; }
+    .control input[type="range"] { width: 100%; accent-color: var(--accent); margin: 0; }
+    .control-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      gap: .45rem;
+    }
+    select {
+      padding: .34rem .55rem;
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      background: var(--panel-2);
+      color: var(--text);
+      font: inherit;
+      font-size: .78rem;
+    }
+
+    .stage-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: .55rem .95rem;
+      border-bottom: 1px solid var(--rule);
+      font-size: .75rem;
+      color: var(--muted);
+    }
+    .stage-wrap {
+      padding: 2.2rem 1.4rem;
+      min-height: 11rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow-x: auto;
+    }
+    .stage-wrap.guide-grid {
+      background-image:
+        linear-gradient(to bottom, color-mix(in srgb, var(--accent) 28%, transparent) 1px, transparent 1px),
+        linear-gradient(to right, color-mix(in srgb, var(--rule) 65%, transparent) 1px, transparent 1px);
+      background-size: 100% 1.25em, 1ch 100%;
+    }
+    #stage {
+      width: 100%;
+      text-align: center;
+      outline: none;
+      word-break: break-word;
+    }
+
+    .compare {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      gap: .85rem;
+    }
+    .compare .card { padding: .95rem 1.1rem; }
+    .compare .label { font-size: .74rem; color: var(--muted); margin-bottom: .4rem; }
+    .compare .sample { font-size: 1.45rem; word-break: break-word; }
+
+    .glyph-card { padding: 1rem 1.1rem; }
+    .glyph-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: .5rem;
+      margin-bottom: .8rem;
+    }
+    .glyph-head h2 { margin: 0; font-size: .92rem; font-weight: 600; }
+    .glyph-head span { font-size: .76rem; color: var(--muted); font-family: ui-monospace, monospace; }
+    .glyph-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(3.2rem, 1fr));
+      gap: .35rem;
+    }
+    .glyph-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: .48rem .25rem;
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .glyph-cell:hover { border-color: var(--accent); background: var(--panel-2); }
+    .glyph-cell .g { font-size: 1.25rem; line-height: 1.1; }
+    .glyph-cell .c { font-size: .68rem; color: var(--muted); margin-top: .25rem; font-family: ui-monospace, monospace; }
+
+    footer {
+      font-size: .76rem;
+      color: var(--muted);
+      padding-top: .5rem;
+      border-top: 1px solid var(--rule);
+    }
+    footer a { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1 class="alterity">ALTERITY MONO <span>v1.0</span></h1>
+        <p class="subtitle">1000 UPM · 800-unit fixed advance · 95/95 printable ASCII (U+0020–U+007E) · Unhinted</p>
+      </div>
+      <div class="links">
+        <a class="btn primary" href="AlterityMono-Regular.woff2" download>Download WOFF2</a>
+        <a class="btn" href="OFL.txt">OFL 1.1</a>
+      </div>
+    </header>
+
+    <div class="presets" aria-label="Presets">
+      <button type="button" class="btn preset" data-preset="THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG">Pangram</button>
+      <button type="button" class="btn preset" data-preset="ABCDEFGHIJKLMNOPQRSTUVWXYZ">A–Z</button>
+      <button type="button" class="btn preset" data-preset="0123456789">0–9</button>
+      <button type="button" class="btn preset" data-preset="SECTOR 04 // NODE-17 // 2026.12.28">Labels</button>
+      <button type="button" class="btn preset" data-preset="!@#$%^&*()_+-=[]{}|;:',.<>?/~`">Symbols</button>
+      <button type="button" class="btn preset" data-preset="!&quot;#$%&amp;'()*+,-./0123456789:;&lt;=&gt;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~">Full ASCII</button>
+    </div>
+
+    <section class="card controls" aria-label="Specimen controls">
+      <div class="control">
+        <label for="size">Size <strong id="sizeVal">56px</strong></label>
+        <input id="size" type="range" min="18" max="112" value="56">
+      </div>
+      <div class="control">
+        <label for="track">Tracking <strong id="trackVal">0.12em</strong></label>
+        <input id="track" type="range" min="-4" max="35" value="12">
+      </div>
+      <div class="control">
+        <label for="lh">Line Height <strong id="lhVal">1.20</strong></label>
+        <input id="lh" type="range" min="85" max="190" value="120">
+      </div>
+      <div class="control-row">
+        <button id="toggleGrid" type="button" class="btn">Grid: Off</button>
+        <button id="toggleCase" type="button" class="btn">Case: Raw</button>
+        <select id="tint" aria-label="Text color">
+          <option value="var(--text)">Text</option>
+          <option value="var(--accent)">Accent</option>
+          <option value="var(--muted)">Muted</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="stage-head">
+        <span>Editable Specimen (click &amp; type directly)</span>
+        <span id="metrics" class="mono">19 chars</span>
+      </div>
+      <div id="stageWrap" class="stage-wrap">
+        <div id="stage" contenteditable="true" spellcheck="false" class="alterity" style="font-size:56px; letter-spacing:0.12em; line-height:1.2; color:var(--text);">THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG</div>
+      </div>
+    </section>
+
+    <section class="compare">
+      <div class="card">
+        <div class="label">Alterity Mono (24px)</div>
+        <div id="cmpCustom" class="alterity sample">THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG</div>
+      </div>
+      <div class="card">
+        <div class="label">System Monospace (24px)</div>
+        <div id="cmpMono" class="mono sample">THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG</div>
+      </div>
+    </section>
+
+    <section class="card glyph-card">
+      <div class="glyph-head">
+        <h2>Printable ASCII Sheet (U+0020–U+007E)</h2>
+        <span id="glyphBadge">Click any glyph to inspect</span>
+      </div>
+      <div id="glyphGrid" class="glyph-grid"></div>
+    </section>
+
+    <footer>
+      Copyright (c) 2026 /]quarion · Reserved Font Name &ldquo;Alterity Mono&rdquo; · Released under the <a href="OFL.txt">SIL Open Font License 1.1</a>.
+    </footer>
+  </div>
+
+  <script>
+    const stage = document.getElementById("stage");
+    const stageWrap = document.getElementById("stageWrap");
+    const size = document.getElementById("size");
+    const track = document.getElementById("track");
+    const lh = document.getElementById("lh");
+    const tint = document.getElementById("tint");
+    const toggleGrid = document.getElementById("toggleGrid");
+    const toggleCase = document.getElementById("toggleCase");
+    const sizeVal = document.getElementById("sizeVal");
+    const trackVal = document.getElementById("trackVal");
+    const lhVal = document.getElementById("lhVal");
+    const metrics = document.getElementById("metrics");
+    const cmpCustom = document.getElementById("cmpCustom");
+    const cmpMono = document.getElementById("cmpMono");
+    const glyphGrid = document.getElementById("glyphGrid");
+    const glyphBadge = document.getElementById("glyphBadge");
+
+    const caseModes = ["none", "uppercase", "lowercase"];
+    const caseLabels = { none: "Raw", uppercase: "UPPER", lowercase: "lower" };
+    let caseIdx = 0;
+
+    function sync() {
+      const s = size.value;
+      const t = (Number(track.value) / 100).toFixed(2);
+      const l = (Number(lh.value) / 100).toFixed(2);
+      stage.style.fontSize = s + "px";
+      stage.style.letterSpacing = t + "em";
+      stage.style.lineHeight = l;
+      stage.style.color = tint.value;
+      stage.style.textTransform = caseModes[caseIdx];
+      sizeVal.textContent = s + "px";
+      trackVal.textContent = t + "em";
+      lhVal.textContent = l;
+      const txt = stage.textContent || "";
+      metrics.textContent = txt.length + " chars";
+      cmpCustom.textContent = txt;
+      cmpMono.textContent = txt;
+      cmpCustom.style.letterSpacing = t + "em";
+      cmpMono.style.letterSpacing = t + "em";
+      cmpCustom.style.textTransform = caseModes[caseIdx];
+      cmpMono.style.textTransform = caseModes[caseIdx];
+    }
+
+    [size, track, lh, tint].forEach((el) => el.addEventListener("input", sync));
+    stage.addEventListener("input", sync);
+
+    toggleGrid.addEventListener("click", () => {
+      const on = stageWrap.classList.toggle("guide-grid");
+      toggleGrid.textContent = on ? "Grid: On" : "Grid: Off";
+    });
+
+    toggleCase.addEventListener("click", () => {
+      caseIdx = (caseIdx + 1) % caseModes.length;
+      toggleCase.textContent = "Case: " + caseLabels[caseModes[caseIdx]];
+      sync();
+    });
+
+    document.querySelectorAll(".preset").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        stage.textContent = btn.dataset.preset;
+        sync();
+      });
+    });
+
+    for (let cp = 0x20; cp <= 0x7E; cp++) {
+      const ch = String.fromCodePoint(cp);
+      const label = cp === 0x20 ? "SP" : ch;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "glyph-cell";
+      const g = document.createElement("span");
+      g.className = "g alterity";
+      g.textContent = ch;
+      const c = document.createElement("span");
+      c.className = "c";
+      c.textContent = label;
+      btn.append(g, c);
+      btn.addEventListener("click", () => {
+        stage.textContent = cp === 0x20 ? "A B C" : ch.repeat(3);
+        glyphBadge.textContent = `'${label}' · U+${cp.toString(16).toUpperCase().padStart(4, "0")}`;
+        sync();
+      });
+      glyphGrid.appendChild(btn);
+    }
+
+    sync();
+  </script>
+</body>
+</html>

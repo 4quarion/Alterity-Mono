@@ -1,0 +1,36 @@
+FONTLOG — Alterity Mono
+
+Copyright (c) 2026, /]quarion, with Reserved Font Name "Alterity Mono".
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+See OFL.txt and https://openfontlicense.org/.
+
+Basic font information
+----------------------
+An original all-caps geometric monospace display typeface, with angled
+terminals, chamfered forms, split strokes and consistent cell dimensions.
+Initially developed under the working name Imperfect Order Display Mono.
+The release includes editable polygon outlines, a build script, TrueType
+and WOFF binaries and a printable ASCII specimen.
+
+Development history
+-------------------
+v0.1 — 2026-12-28
+  First alphanumeric prototype. 26 uppercase designs and 10 numerals;
+  26 lowercase aliases. Width and stroke normalization established.
+
+v0.2 — 2026-12-28
+  Revised inner diagonals in M/N/W; refined 2 and exact rotational 6/9.
+  Z03A retained. Preserved unaffected outlines.
+
+v1.0 — 2026-12-28
+  Completed all 32 printable ASCII punctuation/symbol designs.
+  Verified 95 printable code points; existing glyphs unchanged.
+  Renamed to Alterity Mono from the development codename.
+  Added OFL 1.1 and reserved font name, source/build package,
+  interactive specimen and documented limitations.
+
+Acknowledgments
+---------------
+/]quarion: design direction, geometry decisions, sketches, and iteration.
+Developed via iterative design with AI-assisted font compilation, and validation.
+The renders used on the repo constructing the test site, and associated scripts are AI assisted content.

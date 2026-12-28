@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "family": "Alterity Mono",
+  "printable_codepoints": 95,
+  "glyphs": 70,
+  "all_original_contours_and_metrics_identical": true,
+  "deterministic_two_builds": true,
+  "embedding_fsType": 0,
+  "files": {
+    "AlterityMono-Regular.woff": "4127f5843c6089f51b93e035cf16a3951fc235fa524ee2f801913123c6ec7d47",
+    "AlterityMono-Regular.ttf": "83afdb010592484b4bcc935124a96e537cef2b0f2a27db487f678300ab470513"
+  }
+}
