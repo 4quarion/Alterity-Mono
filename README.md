@@ -13,7 +13,7 @@ Originally built for Personal Use. Open `docs/index.html` or go to the [site](ht
 - **70 glyphs total**, including `space` and `.notdef`
 - **Metrics:** 1000 UPM · 800-unit fixed advance · 720-unit cap height
 - **Formats:** TTF, WOFF, WOFF2 (`fonts/`)
-- Bold and weight is in the works (I do not guarantee every weight will be accounted for)
+- Bold weight is in the works (I do not guarantee every weight will be accounted for)
 - Extended Latin is planned for a future release.
 
 ## Building from source
